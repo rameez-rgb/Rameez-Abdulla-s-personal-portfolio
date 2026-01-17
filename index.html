@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rameez Abdulla | Cyber Security & Developer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div id="app">
+        <header class="glass-header">
+            <nav>
+                <div class="logo">&lt;Rameez /&gt;</div>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i data-lucide="menu"></i>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero">
+                <div class="hero-content">
+                    <h2 class="glitch" data-text="Hello, World!">Hello, World!</h2>
+                    <h1>I'm <span class="highlight">Rameez Abdulla</span></h1>
+                    <div class="typing-container">
+                        <span id="typewriter"></span><span class="cursor">|</span>
+                    </div>
+                    <p class="tagline">Securing the digital frontier & building the future.</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn primary">Get In Touch</a>
+                        <a href="#projects" class="btn secondary">View Work</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/rameez-rgb" target="_blank" aria-label="GitHub"><i
+                                data-lucide="github"></i></a>
+                        <a href="https://instagram.com/rameez._abdulla" target="_blank" aria-label="Instagram"><i
+                                data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- Canvas for Matrix/Cyber effect can go here -->
+                    <div class="cyber-circle"></div>
+                </div>
+            </section>
+
+            <section id="about">
+                <h2 class="section-title">01. About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a passionate <strong>Cyber Security Officer</strong> and <strong>Penetration
+                                Tester</strong> currently pursuing my BCA at Kannur University.
+                            I bridge the gap between secure coding and creative development.
+                        </p>
+                        <p>
+                            Beyond security, I am a skilled <strong>Video Editor</strong> and
+                            <strong>Developer</strong>, bringing a unique blend of technical expertise and creative
+                            vision to every project.
+                        </p>
+                    </div>
+                    <div class="about-visual">
+                        <div class="profile-card-mockup">
+                            <div class="terminal-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="terminal-body">
+                                <p><span class="prompt">user@rameez:~$</span> whoami</p>
+                                <p class="response">Rameez Abdulla</p>
+                                <p><span class="prompt">user@rameez:~$</span> current_status</p>
+                                <p class="response">Student @ Kannur University</p>
+                                <p><span class="prompt">user@rameez:~$</span> skills</p>
+                                <p class="response">["Pentesting", "Dev", "Editing"]</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 class="section-title">02. Skills</h2>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3><i data-lucide="shield"></i> Cyber Security</h3>
+                        <ul>
+                            <li>Penetration Testing</li>
+                            <li>Vulnerability Assessment</li>
+                            <li>Network Security</li>
+                            <li>Ethical Hacking</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i data-lucide="code"></i> Development</h3>
+                        <ul>
+                            <li>Web Development</li>
+                            <li>Python / Scripting</li>
+                            <li>Database Management</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i data-lucide="video"></i> Creative</h3>
+                        <ul>
+                            <li>Video Editing</li>
+                            <li>Content Creation</li>
+                            <li>Adobe Creative Suite</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h2 class="section-title">03. Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project Placeholder 1 -->
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>Portfolio Website</h3>
+                            <p>A personal portfolio website with a cyber-security aesthetic.</p>
+                            <div class="tech-stack">
+                                <span>HTML</span><span>CSS</span><span>JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#"><i data-lucide="github"></i></a>
+                                <a href="#"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more projects here later -->
+                </div>
+                <div class="more-projects">
+                    <a href="https://github.com/rameez-rgb" target="_blank" class="btn secondary">View More on
+                        GitHub</a>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2 class="section-title">04. Contact</h2>
+                <div class="contact-content">
+                    <p>Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder="Name">
+                            <label for="name">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder="Email">
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required placeholder="Message"></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn primary big-btn">Send Message</button>
+                    </form>
+                    <div class="social-footer">
+                        <a href="https://instagram.com/rameez._abdulla" target="_blank">Instagram: @rameez._abdulla</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Designed & Built by Rameez Abdulla</p>
+        </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
